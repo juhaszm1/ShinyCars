@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #f5f5f5;
+}
+
+.fejlec {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 2px solid #f47721;
+}
+
+.marka-logo {
+  display: block;
+  width: 65px;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: #222;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #f47721;
+}
+
+.fejlec select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.oldal > main {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 24px;
+  background: #fff;
+}
+
+main p {
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .fejlec {
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .oldal > main {
+    margin: 16px;
+    padding: 20px;
+  }
+}
