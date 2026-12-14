@@ -1,0 +1,6 @@
+@shinycars_HostAddress = http://localhost:5294
+
+GET {{shinycars_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
